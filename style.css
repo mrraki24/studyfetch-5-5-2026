@@ -1,0 +1,345 @@
+
+.container{
+        height: 40px;
+    display: flex;
+    justify-content: space-between;
+        align-items:center;
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: 1px solid #e0e0e0;
+}
+
+.image-size{
+    width: 100px;
+}
+nav ul{
+    display: flex;
+     list-style: none;
+     gap:20px;
+
+}
+nav a{
+    text-decoration: none;
+    color: black;
+}
+.button{
+    display: flex;
+    gap: 10px;
+
+ 
+}
+.btn1{
+    border-radius: 50px;
+    background-color: blue;
+    color: white;
+    border:3px solid blue;
+    padding: 10px;
+    
+}
+.btn2{
+     border-radius: 50px;
+     border: 1px solid black;
+     color: black;
+        padding:12px 22px;
+
+     background-color: white;
+}
+.btn5{
+    background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border-radius:50px ;
+    border: 10px solid blue;
+}
+.container2{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.container3{
+    background-color: whitesmoke;
+    height: 70vh;
+}
+.section3{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+.heading{
+    padding: 20px;
+}
+.btn3{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+    
+}
+.btn6{
+        background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border-radius:50px ;
+    border: 10px solid blue;
+}
+.section4{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.change{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px;
+}
+.backgroundcolor{
+    background-color: #a8cfc9;
+    height: 500px;
+}
+.change1{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+.border-changes{
+    border-radius: 30px;
+}
+.container4{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.videos{
+    padding: 20px;
+}
+.container5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}.move-img{
+    width: 100px;
+     position:absolut;
+    top: 20px;
+    left: 50px;
+       animation: upDown 1s ease;
+
+}
+@keyframes upDown {
+    from{
+        transform: translateX(20px);
+    }
+   to{
+    transform: translateY(20PX);
+   }
+}
+.move-img2{
+    width: 100px;
+    height: 200px;
+    border-radius: 20px;
+     position:absolute;
+    top: 30%;
+    left:30%;
+    transform: translate(-50%, -50%);
+       animation: slide 1s ease;
+
+}
+@keyframes slide{
+     from{
+        transform: translateX(20px);
+    }
+
+   to{
+    transform: translateY(20px);
+   }
+}
+.move-img3{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+     position:absolute;
+    top: 20%;
+    left:60%;
+           animation: slide 1s ease;
+
+}
+@keyframes slide{
+      from{
+        transform: translateX(20px);
+    }
+   to{
+    transform: translateY(20px);
+   }
+}
+.move-img4{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+     position:absolute;
+    bottom: -120px;
+left:40px;
+           animation: slide 1s ease;
+
+}
+@keyframes slide{
+      from{
+        transform: translateX(20px);
+    }
+   to{
+    transform: translateY(20px);
+   }
+}
+.move-img5{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+     position:absolute;
+    bottom:80px;
+left:-100px;
+           animation: slide 1s ease;
+
+}
+@keyframes slide{
+      from{
+        transform: translateX(20px);
+    }
+   to{
+    transform: translateY(20px);
+   }
+}
+.move-img6{
+    width: 200px;
+    border-radius: 20px;
+     position:absolute;
+    top: 110%;
+    left:50%;
+    transform: translate(-50%, -50%);
+       animation: slide 1s ease;
+
+}
+@keyframes slide{
+      from{
+        transform: translateX(20px);
+    }
+   to{
+    transform: translateY(20px);
+   }
+}
+.move-img7{
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+     position:absolute;
+     bottom: -30%;
+     left: 80%;
+       animation: slide 1s ease;
+
+}
+@keyframes slide{
+      from{
+        transform: translateX(20px);
+    }
+   to{
+    transform: translateY(20px);
+   }
+}
+
+.tabs {
+    display: flex;
+    border: 2px solid white;
+}
+
+.tabs span {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    background: #eee;
+    cursor: pointer;
+    font-size: 14px;
+}
+.card{
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 10px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+}
+.size{
+    width: 400px;
+    border-radius: 20px;
+}
+.heading1{
+    padding: 20px;
+}
+.card1{
+    background-color:white;
+}
+.contaianer6{
+    display: flex;
+    justify-content: space-evenly;
+    padding:40px;
+
+
+}
+.size3{
+    width: 500px;
+    height: 500px;
+    border-radius: 20px;
+}
+.card4{
+    padding: 30px;
+    align-items: center;
+}
+.font-size{
+    font-size: 50px;
+    font-weight: bolder;
+}
+.font-size2{
+    font-size: 50px;
+}
+.stat-box {
+    height: 30px;
+    width: 30px;
+    padding: 20px 30px;
+    border-left: 3px solid black;
+}
+.font-size6{
+    font-size: 50px;
+    font-weight: bold;
+}
+.inner-card{
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 20px;
+}
+.container7{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: whitesmoke;
+}
+.container8{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.card5{
+    width: 400px;
+    height:550px ;
+    border: 1px solid black;
+    
+}
+.image-size1{
+    width: 400px;
+    height: 300px;
+   border: 20px;
+    
+}
+.container9{
+    display: flex;
+    justify-content: space-evenly;
+}

@@ -7,6 +7,13 @@
     padding: 12px 30px;
     border-radius: 50px;
     border: 1px solid #e0e0e0;
+       position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    background: white;
+    z-index: 1000;
 }
 
 .image-size{
@@ -60,7 +67,7 @@ nav a{
 }
 .container3{
     background-color: whitesmoke;
-    height: 70vh;
+    height: 90vh;
 }
 .section3{
     display: flex;
@@ -119,17 +126,18 @@ nav a{
     justify-content: center;
     align-items: center;
     text-align: center;
-}.move-img{
-    width: 100px;
-     position:absolut;
-    top: 20px;
+}
+.move-img{
+    width: 150px;
+     position:relative;
+    top:100px;
     left: 50px;
        animation: upDown 1s ease;
 
 }
 @keyframes upDown {
     from{
-        transform: translateX(20px);
+        transform: translateX(0);
     }
    to{
     transform: translateY(20PX);
@@ -148,7 +156,7 @@ nav a{
 }
 @keyframes slide{
      from{
-        transform: translateX(20px);
+        transform: translateX(0);
     }
 
    to{
@@ -167,7 +175,7 @@ nav a{
 }
 @keyframes slide{
       from{
-        transform: translateX(20px);
+        transform: translateX(0);
     }
    to{
     transform: translateY(20px);
@@ -185,7 +193,7 @@ left:40px;
 }
 @keyframes slide{
       from{
-        transform: translateX(20px);
+        transform: translateX(0);
     }
    to{
     transform: translateY(20px);
@@ -203,7 +211,7 @@ left:-100px;
 }
 @keyframes slide{
       from{
-        transform: translateX(20px);
+        transform: translateX(0);
     }
    to{
     transform: translateY(20px);
@@ -213,15 +221,15 @@ left:-100px;
     width: 200px;
     border-radius: 20px;
      position:absolute;
-    top: 110%;
+    bottom:130px;
     left:50%;
-    transform: translate(-50%, -50%);
+    transform: translate(50%, 50%);
        animation: slide 1s ease;
 
 }
 @keyframes slide{
       from{
-        transform: translateX(20px);
+        transform: translateX(0);
     }
    to{
     transform: translateY(20px);
@@ -232,14 +240,14 @@ left:-100px;
     height: 150px;
     border-radius: 20px;
      position:absolute;
-     bottom: -30%;
-     left: 80%;
+     bottom: 30px;
+     right: 30px;
        animation: slide 1s ease;
 
 }
 @keyframes slide{
       from{
-        transform: translateX(20px);
+        transform: translateX(0);
     }
    to{
     transform: translateY(20px);
@@ -255,9 +263,10 @@ left:-100px;
     flex: 1;
     text-align: center;
     padding: 15px;
-    background: #eee;
+    background:white;
     cursor: pointer;
     font-size: 14px;
+    border:1px solid black;
 }
 .card{
     padding: 20px;
@@ -313,7 +322,8 @@ left:-100px;
 .inner-card{
     border: 1px solid black;
     padding: 10px;
-    border-radius: 20px;
+overflow: hidden;
+    border-radius: 10px;
 }
 .container7{
     display: flex;
@@ -330,16 +340,93 @@ left:-100px;
 .card5{
     width: 400px;
     height:550px ;
-    border: 1px solid black;
-    
+    border: 1px solid black; 
+    border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+   border-bottom-left-radius: 10px;
+   border-bottom-right-radius: 10px;
+       overflow: hidden;
 }
 .image-size1{
     width: 400px;
     height: 300px;
    border: 20px;
+   border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+   cursor: pointer;
+   object-fit: cover;
+       transition: 0.4s;
+
+       overflow: hidden;
+
     
+}
+.image-size1:hover{
+       transform: scale(1.1);
 }
 .container9{
     display: flex;
     justify-content: space-evenly;
+}
+.card-inner{
+    padding: 20px;
+}
+
+.container10{
+    display: flex;
+    justify-content: space-between;
+}
+.inner{
+    padding:30px;
+}
+.card-color{
+    background-color:#f3e5f5;
+    margin: 20px;
+    
+}
+.container11{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+ul li {
+    list-style: none;
+}
+.images{
+    padding: 30px;
+}
+
+.social-icons a {
+  margin-left: 15px;
+  font-size: 20px;
+  color: #333;
+  text-decoration: none;
+
+}
+.badges img {
+  height: 50px;
+  padding: 20px;
+}
+.top{
+    padding: 20px;
+    
+}
+
+.bottom{
+    padding: 20px;
+    
+}
+details summary {
+    list-style: none ;
+    cursor: pointer;
+    
+}
+
+details summary::after {
+    content: "+";
+    font-size: 20px;
+}
+
+.outer{
+    padding: 20px;
 }
